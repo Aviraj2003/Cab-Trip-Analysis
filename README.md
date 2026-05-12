@@ -8,19 +8,18 @@ An interactive Power BI dashboard built to analyze Uber trip data and generate i
 
 ## 🔹 Overview Dashboard
 
-![Uber Trip Analysis Dashboard](Images/dashboard_overview.jpg)
-
+![Uber Dashboard](dashboard.JPG)
 ---
 
 ## 🔹 Time & Revenue Analysis
 
-![Uber Trip Analysis Graphs](Images/graphs_analysis.jpg)
+![Graphs Analysis](graphs.jpeg)
 
 ---
 
 ## 🔹 Data Model View
 
-![Power BI Data Model](Images/data_model.png)
+![Data Model](model.JPG)
 
 ---
 
